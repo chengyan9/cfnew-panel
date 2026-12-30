@@ -1,18 +1,13 @@
 [build]
-  command = ""
-  publish = "public"
-  functions = "api"
+  command = "npm run build:vercel"
+  publish = "dist/vercel/public"
+  functions = "dist/vercel/api"
+
+[functions]
+  included_files = ["dist/vercel/data/**"]
 
 [[redirects]]
   from = "/*"
   to = "/.netlify/functions/index"
   status = 200
   force = true
-
-
-
-
-
-
-
-
