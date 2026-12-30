@@ -1,5 +1,5 @@
 [build]
-  command = "npm run build:vercel && cp dist/vercel/data/* ."
+  command = "npm run build:vercel && cp src/dist/vercel/data/* ."
   publish = "public"
   functions = "api"
 
