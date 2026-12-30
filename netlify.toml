@@ -1,0 +1,18 @@
+[build]
+  command = ""
+  publish = "public"
+  functions = "api"
+
+[[redirects]]
+  from = "/*"
+  to = "/.netlify/functions/index"
+  status = 200
+  force = true
+
+
+
+
+
+
+
+
