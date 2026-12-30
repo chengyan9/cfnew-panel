@@ -1,10 +1,10 @@
 [build]
-  command = "npm run build:vercel && cp src/dist/vercel/data/* . && cp src/dist/vercel/data/* api/"
+  command = "npm run build:vercel"
   publish = "public"
-  functions = "api"
+  functions = "src/dist/vercel/api"
 
 [functions]
-  included_files = ["index.html", "bridge.js", "theme.css", "geist.woff2", "geist-mono.woff2", "geist.LICENSE", "singbox-rules.json.gz", "singbox-rules.LICENSE", "rules.NOTICE.md", "api/index.html", "api/bridge.js", "api/theme.css", "api/geist.woff2", "api/geist-mono.woff2", "api/geist.LICENSE", "api/singbox-rules.json.gz", "api/singbox-rules.LICENSE", "api/rules.NOTICE.md"]
+  included_files = ["src/dist/vercel/data/**"]
 
 [[redirects]]
   from = "/*"
